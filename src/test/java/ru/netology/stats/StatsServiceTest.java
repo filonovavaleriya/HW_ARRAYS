@@ -6,7 +6,7 @@ import org.junit.jupiter.api.Test;
 public class StatsServiceTest {
 
     @Test
-    public void testTotalSum() {
+    public void testTotalSales() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
         long actual = service.totalSales(sales);
@@ -16,7 +16,7 @@ public class StatsServiceTest {
     }
 
     @Test
-    public void testAverageSum() {
+    public void testAverageSales() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
         double actual = service.averageSales(sales);
@@ -26,7 +26,7 @@ public class StatsServiceTest {
     }
 
     @Test
-    public void testMonthMaximum() {
+    public void testMaxMonthSales() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
         long actual = service.maxMonthSales(sales);
@@ -36,7 +36,7 @@ public class StatsServiceTest {
     }
 
     @Test
-    public void testMonthMinimum() {
+    public void testMinMonthSales() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
         long actual = service.minMonthSales(sales);
@@ -46,7 +46,7 @@ public class StatsServiceTest {
     }
 
     @Test
-    public void testMonthBellowAverage() {
+    public void testBelowAverageSales() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
         long actual = service.belowAverageSales(sales);
@@ -56,7 +56,7 @@ public class StatsServiceTest {
     }
 
     @Test
-    public void testMonthAboveAverage() {
+    public void testAboveAverageSales() {
         StatsService service = new StatsService();
         long[] sales = {8, 15, 13, 15, 17, 20, 19, 20, 7, 14, 14, 18};
         long actual = service.aboveAverageSales(sales);
