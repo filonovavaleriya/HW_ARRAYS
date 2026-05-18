@@ -3,7 +3,7 @@ package ru.netology.stats;
 
 public class StatsService {
 
-    public long totalSales (long[] sales) {
+    public long totalSales(long[] sales) {
         long total = 0; // сумму всех продаж
         for (long sale : sales) {
             total += sale;
@@ -12,8 +12,8 @@ public class StatsService {
     }
 
     public double averageSales(long[] sales) {
-            validateSales(sales); // среднюю сумму продаж в месяц
-            return (double) totalSales(sales) / sales.length;
+        validateSales(sales); // среднюю сумму продаж в месяц
+        return (double) totalSales(sales) / sales.length;
     }
 
     private void validateSales(long[] sales) {
